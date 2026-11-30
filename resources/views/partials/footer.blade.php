@@ -2,7 +2,7 @@
     <div class="footer-grid">
         <div>
             <a class="brand" href="{{ route('home') }}" aria-label="{{ config('app.name') }} — Home">
-                <img src="{{ asset('images/logo2.png') }}" alt="{{ config('app.name') }}" class="brand-logo" width="120"
+                <img src="{{ asset('images/logo1.png') }}" alt="{{ config('app.name') }}" class="brand-logo" width="120"
                     height="30">
             </a>
             <p>Premium fit-outs, fixtures, and furniture for brands that want a room to feel inevitable.</p>
