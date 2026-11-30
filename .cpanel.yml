@@ -1,0 +1,4 @@
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home2/simachid/public_html/
+    - /bin/cp -R public/. $DEPLOYPATH
