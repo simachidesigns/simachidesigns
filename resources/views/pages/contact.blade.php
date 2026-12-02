@@ -1,5 +1,5 @@
 @extends('layouts.site')
-@section('title', 'Contact — Atmosphere')
+@section('title', 'Contact — Simachi Designs')
 
 @section('content')
     <header class="page-hero">
@@ -16,7 +16,7 @@
                 <p>{{ $site['factory'] }}</p>
                 <p><a href="mailto:{{ $site['email'] }}">{{ $site['email'] }}</a></p>
                 <p><a href="tel:{{ $site['phone_href'] }}">{{ $site['phone'] }}</a></p>
-                <p>Mumbai · Dubai</p>
+                <p> ·  INDIA  ·  SINGAPORE </p>
             </div>
             <form class="panel" method="post" action="{{ route('contact.store') }}">
                 @csrf
