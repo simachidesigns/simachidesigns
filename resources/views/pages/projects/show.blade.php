@@ -1,5 +1,5 @@
 @extends('layouts.site')
-@section('title', $project->title.' — Atmosphere')
+@section('title', $project->title.' — Simachi Designs')
 
 @section('content')
     <header class="page-hero">

@@ -2,8 +2,22 @@
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    /* Fonts */
+    --font-sans: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+
+    /* Brand Colors */
+    --color-gold: #D19034;
+    --color-gold-light: #ca8011;
+    --color-gold-soft: #f9f4ed; /* A very light version for backgrounds */
+    
+    --color-brand-black: #111111; /* Using 'brand-black' to avoid overriding default black */
+    --color-brand-deep: #050505;
+    
+    --color-muted: #666666;
+    --color-line: #E5E5E5;
 }

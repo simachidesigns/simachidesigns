@@ -1,11 +1,11 @@
 @extends('layouts.site')
-@section('title', 'Careers — Atmosphere')
+@section('title', 'Careers — Simachi Designs')
 
 @section('content')
     <header class="page-hero">
         <p class="kicker">Careers</p>
         <h1>Grow together. Thrive together.</h1>
-        <p>Atmosphere is a workplace built on empathy, cooperation, and the chance to make rooms that outlast a season. Design, manufacturing, and the people who hold both together.</p>
+        <p>Simachi Designs is a workplace built on empathy, cooperation, and the chance to make rooms that outlast a season. Design, manufacturing, and the people who hold both together.</p>
     </header>
     <section class="section" style="padding-top: 0;">
         <div class="two">
