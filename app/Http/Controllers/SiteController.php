@@ -50,7 +50,7 @@ class SiteController extends Controller
             'related' => Service::query()->where('type', $service->type)->whereKeyNot($service->id)->orderBy('sort_order')->get(),
             'projects' => Project::query()->when(
                 $service->type === 'segment',
-                fn ($query) => $query->whereIn('category', $this->categoriesFor($service->slug))
+                fn($query) => $query->whereIn('category', $this->categoriesFor($service->slug))
             )->orderBy('sort_order')->limit(3)->get(),
         ]);
     }
@@ -58,12 +58,12 @@ class SiteController extends Controller
     public function projects(Request $request): View
     {
         $category = $request->string('category')->toString();
-        if (! array_key_exists($category, Project::CATEGORIES)) {
+        if (!array_key_exists($category, Project::CATEGORIES)) {
             $category = '';
         }
 
         $projects = Project::query()
-            ->when($category !== '', fn ($query) => $query->where('category', $category))
+            ->when($category !== '', fn($query) => $query->where('category', $category))
             ->orderBy('sort_order')
             ->paginate(9)
             ->withQueryString();
@@ -103,10 +103,16 @@ class SiteController extends Controller
         ]);
     }
 
+
+
     public function careers(): View
     {
         return view('pages.careers', [
-            'openings' => Opening::query()->where('is_open', true)->orderBy('department')->orderBy('title')->get(),
+            'openings' => Opening::query()
+                ->where('is_open', true)
+                ->orderBy('department')
+                ->orderBy('title')
+                ->get(),
         ]);
     }
 
