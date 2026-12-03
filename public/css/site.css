@@ -1,27 +1,33 @@
+
 :root {
     /* SimAchi — Gold > White > Black Hierarchy */
-    
-    /* Primary: Gold */
-    --gold: #c5986d;        /* Soft Champagne Gold */
-    --gold-light: #E8D5B5;  /* Pale Gold for subtle backgrounds */
-    --gold-deep: #A98548;   /* Darker Gold for hover/text */
-    --gold-soft: rgba(197, 164, 109, 0.15);
+
+    /* Primary: Signature Gold */
+    --gold: #8C6227;        
+    --gold-light: #dfbf929f;  
+    --gold-deep: #6F4D1F;   
+    --gold-soft: rgba(140, 98, 39, 0.12);
 
     /* Secondary: White */
     --white: #FFFFFF;
-    --off-white: #F9F9F7;   /* Warm Pearl White */
+    --off-white: #F9F9F7;
 
-    /* Tertiary: Black (Used sparingly) */
-    --black: #202124;       /* Graphite Black */
-    --ink: #333333;         /* Charcoal Text */
-    --muted: #777777;       /* Muted Grey */
-    
+    /* Tertiary: Black */
+    --black: #202124;
+    --ink: #333333;
+    --muted: #777777;
+
     /* Lines & Shadows */
-    --line: rgba(197, 164, 109, 0.3); /* Gold-tinted lines */
-    --shadow: 0 24px 60px rgba(197, 164, 109, 0.12); 
-    --shadow-3d: 4px 4px 0 var(--gold-deep), 8px 8px 0 rgba(197, 164, 109, 0.1), 12px 12px 20px rgba(0, 0, 0, 0.05);
-    --shadow-soft: 2px 2px 0 var(--gold), 4px 4px 12px var(--gold-soft);
+    --line: rgba(140, 98, 39, 0.25);
+    --shadow: 0 24px 60px rgba(140, 98, 39, 0.12);
+    --shadow-3d: 4px 4px 0 var(--gold-deep),
+                 8px 8px 0 rgba(140, 98, 39, 0.10),
+                 12px 12px 20px rgba(0, 0, 0, 0.05);
 
+    --shadow-soft: 2px 2px 0 var(--gold),
+                   4px 4px 12px var(--gold-soft);
+
+    /* Typography */
     --serif: "Cormorant Garamond", Georgia, serif;
     --sans: "Outfit", "Segoe UI", sans-serif;
 }
@@ -752,23 +758,40 @@ textarea { min-height: 140px; resize: vertical; }
     .legal { flex-direction: column; gap: 1rem; text-align: center; }
 }
 
-/* ── WHATSAPP ── */
+/* ── WHATSAPP FLOATING BUTTON ── */
 .whatsapp {
     position: fixed;
-    right: 18px;
-    bottom: 18px;
+    right: 20px;
+    bottom: 20px;
     z-index: 40;
-    width: 56px;
-    height: 56px;
+
+    width: 58px;
+    height: 58px;
     border-radius: 50%;
-    display: grid;
-    place-items: center;
-    background: var(--gold);
-    color: var(--white);
-    font-weight: 700;
-    box-shadow: var(--shadow);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #25D366;
+    color: #FFFFFF;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+    transition: all 0.3s ease;
 }
 
+.whatsapp:hover {
+    background: #128C7E;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.35);
+}
+
+.whatsapp svg {
+    width: 32px;
+    height: 32px;
+    fill: currentColor;
+}
 /* ── PAGER ── */
 .pager {
     display: flex;
@@ -1050,4 +1073,13 @@ textarea { min-height: 140px; resize: vertical; }
     .service-row:hover {
         padding-left: 20px;
     }
+}
+
+
+@keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+    animation: marquee 30s linear infinite;
 }
